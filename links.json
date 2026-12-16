@@ -7,33 +7,48 @@
   },
   "links": [
     {
+      "id": "youtube-main",
+      "platform": "youtube",
       "name": "YouTube",
-      "url": "https://youtube.com/",
-      "icon": "assets/icons/youtube.svg",
+      "url": "https://youtube.com/@Ranbirkr01",
+      "iconType": "default",
+      "icon": "youtube",
+      "customIcon": "",
       "order": 1,
       "active": true
     },
     {
+      "id": "instagram-main",
+      "platform": "instagram",
       "name": "Instagram",
-      "url": "https://instagram.com/",
-      "icon": "assets/icons/instagram.svg",
+      "url": "https://instagram.com/Ranbirkr01",
+      "iconType": "default",
+      "icon": "instagram",
+      "customIcon": "",
       "order": 2,
       "active": true
     },
     {
+      "id": "facebook-main",
+      "platform": "facebook",
       "name": "Facebook",
-      "url": "https://facebook.com/",
-      "icon": "assets/icons/facebook.svg",
+      "url": "https://facebook.com/Ranbirkr01",
+      "iconType": "default",
+      "icon": "facebook",
+      "customIcon": "",
       "order": 3,
       "active": true
     },
     {
-      "name": "Telegram",
-      "url": "https://t.me/",
-      "icon": "assets/icons/telegram.svg",
+      "id": "whatsapp-channel-1",
+      "platform": "whatsapp",
+      "name": "WhatsApp Channel",
+      "url": "https://whatsapp.com/channel/0029Vb97ueGDjiOiBLvvLK0W",
+      "iconType": "default",
+      "icon": "whatsapp",
+      "customIcon": "",
       "order": 4,
       "active": true
     }
   ]
 }
-
