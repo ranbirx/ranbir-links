@@ -1,1 +1,39 @@
 
+{
+  "profile": {
+    "name": "Ranbir Kumar",
+    "bio": "AI • Technology • Digital Skills",
+    "photo": "assets/profile.png"
+  },
+  "links": [
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/",
+      "icon": "assets/icons/youtube.svg",
+      "order": 1,
+      "active": true
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/",
+      "icon": "assets/icons/instagram.svg",
+      "order": 2,
+      "active": true
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/",
+      "icon": "assets/icons/facebook.svg",
+      "order": 3,
+      "active": true
+    },
+    {
+      "name": "Telegram",
+      "url": "https://t.me/",
+      "icon": "assets/icons/telegram.svg",
+      "order": 4,
+      "active": true
+    }
+  ]
+}
+
